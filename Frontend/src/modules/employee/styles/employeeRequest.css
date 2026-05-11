@@ -1,0 +1,59 @@
+.employeeRequest {
+  height: auto;
+  border-radius: 20px;
+  margin: 6rem 2rem 100% 18rem;
+  padding: 1.5rem 2rem 2rem 2rem;
+  font-family: Poppins;
+}
+
+.employeeRequest-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.employeeRequest-buttons {
+  display: flex;
+  align-self: end;
+}
+.employeeRequest-buttons .export .btnExport {
+  background-color: blueviolet;
+  border-radius: 10px;
+  height: 35px;
+  width: 50px;
+  padding-left: 0.7rem;
+  font-weight: 900;
+}
+.employeeRequest-dropdown {
+  display: flex;
+}
+
+.employeeRequest-table {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 600px;
+  width: auto;
+  padding: 1.5rem 2rem 2rem 2rem;
+  border-radius: 20px;
+}
+
+thead tr .center,
+tbody tr .center {
+  text-align: center;
+}
+.noData {
+  color: red;
+  text-align: center;
+}
+
+.employeeRequest-pagination {
+  display: flex;
+  align-self: flex-end;
+}
+
+.calendarCard {
+  display: flex;
+  flex-direction: column;
+  width: 100px;
+}

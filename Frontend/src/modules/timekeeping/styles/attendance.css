@@ -1,0 +1,8 @@
+.attendance {
+  height: auto;
+  background-color: white;
+  border-radius: 20px;
+  margin: 6rem 2rem 100% 18rem;
+  padding: 1.5rem 2rem 2rem 2rem;
+  font-family: Poppins;
+}

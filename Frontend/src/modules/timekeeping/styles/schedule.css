@@ -1,0 +1,56 @@
+.schedule {
+  height: auto;
+  border-radius: 20px;
+  margin: 6rem 2rem 100% 18rem;
+  padding: 1.5rem 2rem 2rem 2rem;
+  font-family: Poppins;
+}
+
+.schedule-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.schedule-buttons {
+  display: flex;
+  align-self: end;
+}
+
+.schedule-dropdown {
+  display: flex;
+}
+
+.schedule-table {
+  background-color: white;
+  height: 600px;
+  width: auto;
+  padding: 1.5rem 2rem 2rem 2rem;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.showEntries {
+  display: flex;
+}
+.showEntries label {
+  margin-top: 7px;
+  margin-right: 5px;
+}
+.showEntries .showSelect {
+  border-radius: 20px;
+}
+thead tr .center,
+tbody tr .center {
+  text-align: center;
+}
+.noData {
+  color: red;
+  text-align: center;
+}
+
+.schedule-pagination {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,193 @@
+.loginContainer {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+.app-bg {
+  height: 1000px;
+  width: 1000px;
+}
+
+.sideContainer {
+  background-color: black;
+  width: 1000px;
+  height: 1000px;
+  display: flex;
+  padding: 10rem 0rem 0rem 20rem;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  margin-top: -20px;
+}
+
+.label {
+  color: white;
+  font-size: 6rem;
+  font-weight: 700;
+  font-family: "Open Sans";
+  margin: -2.5rem 0rem 0rem 2rem;
+}
+
+.formLogin {
+  background-color: #f0eeee;
+  position: absolute;
+  height: 450px;
+  width: 750px;
+  margin: 10rem 0rem 0rem -33rem;
+  border-radius: 20px;
+  padding: 3rem 5rem 0rem 5rem;
+}
+.field {
+  margin-bottom: 15px; /* Adjust the margin as needed */
+}
+
+.userPass {
+  display: flex;
+  margin: 0rem 0rem 2rem 0rem;
+  padding: 0rem 0rem 0rem 2rem;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  font-family: "Poppins";
+}
+.info {
+  background-color: white;
+  display: flex;
+  height: 73px;
+  width: 600px;
+  margin: 0rem 0rem 1rem 0rem;
+  padding: 0rem 0rem 0rem 2rem;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  font-family: "Poppins";
+}
+.info:focus {
+  border: none; /* or border: 1px solid transparent; to hide but preserve layout */
+  outline: none; /* Remove the focus outline (optional) */
+}
+.pass {
+  background-color: white;
+  display: flex;
+  height: 73px;
+  width: 600px;
+  margin: 0rem 0rem 0rem 0rem;
+  padding: 0rem 0rem 0rem 0.2rem;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  font-family: "Poppins";
+}
+.pass:focus {
+  border: none; /* or border: 1px solid transparent; to hide but preserve layout */
+  outline: none; /* Remove the focus outline (optional) */
+}
+.password-toggle-icon {
+  margin: 1.5rem 2rem 0rem 0rem;
+  font-size: 25px;
+}
+
+.forgot {
+  display: flex;
+  padding: 0rem 1rem 0.5rem 13rem;
+  font-size: 15px;
+  text-decoration: none;
+  color: black;
+}
+.forgot:hover {
+  color: blue;
+}
+
+.signin {
+  background-color: #ffc700;
+  width: 600px;
+  height: 73px;
+  color: black;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  font-family: "Poppins";
+  font-weight: 600;
+}
+
+@media only screen and (max-width: 1080px) {
+  .loginContainer {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .app-bg {
+    height: 993px;
+    width: 1000px;
+  }
+
+  .sideContainer {
+    background-color: red;
+    width: 800px;
+    height: 800px;
+    margin: 6rem;
+    position: absolute;
+  }
+
+  .logo {
+    width: 70px;
+    margin: 0rem 0rem 0rem -6rem;
+    height: 70px;
+  }
+
+  h1 {
+    color: white;
+    font-size: 6rem;
+    font-weight: 700;
+    font-family: "Open Sans";
+    margin-right: 42rem;
+  }
+
+  .formLogin {
+    background-color: #f0eeee;
+    position: absolute;
+    height: 400px;
+    width: 700px;
+    margin: 10rem 0rem 0rem -73rem;
+    border-radius: 20px;
+    padding: 1rem 5rem 0rem 5rem;
+  }
+
+  .info {
+    display: flex;
+    height: 73px;
+    width: 600px;
+    margin: 0rem 0rem 0rem -2rem;
+    padding: 0rem 0rem 0rem 1rem;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    justify-content: space-evenly;
+    font-family: "Poppins";
+  }
+
+  .for-rem {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Poppins";
+    font-weight: 600;
+  }
+
+  .nice {
+    display: flex;
+    margin: 0rem 1rem 0rem 0rem;
+  }
+
+  .signin {
+    background-color: #ffc700;
+    width: 600px;
+    height: 73px;
+    margin: 4rem 0rem 0rem -2rem;
+    color: white;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    font-family: "Poppins";
+    font-weight: 600;
+  }
+}

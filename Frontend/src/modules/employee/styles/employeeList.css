@@ -1,0 +1,45 @@
+.employeeList {
+  height: auto;
+  border-radius: 20px;
+  margin: 6rem 2rem 100% 18rem;
+  padding: 1.5rem 2rem 2rem 2rem;
+  font-family: Poppins;
+}
+
+.employeeList-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.employeeList-buttons {
+  display: flex;
+  align-self: end;
+}
+.employeeList-dropdown {
+  display: flex;
+}
+
+.employeeList-table {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 600px;
+  width: auto;
+  padding: 1.5rem 2rem 2rem 2rem;
+  border-radius: 20px;
+}
+
+thead tr .center,
+tbody tr .center {
+  text-align: center;
+}
+.noData {
+  color: red;
+  text-align: center;
+}
+
+.employeeList-pagination {
+  display: flex;
+  align-self: flex-end;
+}
